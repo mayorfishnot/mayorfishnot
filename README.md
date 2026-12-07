@@ -1,7 +1,7 @@
 <p align=center>
-  <img src="https://files.catbox.moe/ukvicj.gif">
   <img src="https://files.catbox.moe/1f6zmg.png"> <br>
-${\color{#439158}\textsf{evon . charlie}} \space {\color{#a5e6c3}\textsf{"}} \space {\color{#a5e6c3}\textsf{it/any}}$ <br>
-$\color{#439158}\textsf{6w5} \space {\color{#a5e6c3}\textsf{˙}}\space {\color{#a5e6c3}\textsf{sp 694}}$ <br>
-${\color{#439158}\textsf{susp. sys}} \space {\color{#a5e6c3}\textsf{¯}} \space {\color{#a5e6c3}\textsf{whole git wip bye}}$
+${\color{#2769cb}\textsf{evon . charlie . risers}} \space {\color{#409cf7}\textsf{"}} \space {\color{#3599e6}\textsf{it/any}}$ <br>
+  $\color{#2769cb}\textsf{6w5} \space {\color{#409cf7}\textsf{˙}}\space {\color{#3599e6}\textsf{sp 694}}$ <br>
+${\color{#2769cb}\textsf{susp. sys}} \space {\color{#409cf7}\textsf{¯}} \space {\color{#3599e6}\textsf{mostly wip git}}$ <br> 
+  <img src="https://files.catbox.moe/ukvicj.gif"> 
 </p>
